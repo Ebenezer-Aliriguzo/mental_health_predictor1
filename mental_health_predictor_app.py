@@ -96,9 +96,20 @@ final_input_np = scaler.transform([final_input])
 # if st.button("Predict"):
 if st.button("Submit and Get your Result"):
     prediction = model.predict(final_input_np)
-    if prediction[0] == 1:
-        st.error("⚠️ You  need mental health treatment. Contact an approved mental health hospital nearest to you")
-    else:
-        st.success("✅ You need mental health treatment.")
+if prediction[0] == 1:
+    st.warning(
+        "⚠️ The model indicates an elevated likelihood "
+        "of requiring mental health treatment. "
+        "Consider consulting a qualified mental health professional or visit a government approved hospital."
+    )
+else:
+    st.success(
+        "✅ The model does not indicate an elevated "
+        "likelihood of requiring mental health treatment."
+    )
+
+st.caption(
+    "This is a Artificial Intelligence machine learning process, for medical diagnosis a qualified mental health professional or visit a government approved hospital."
+)
 
 
