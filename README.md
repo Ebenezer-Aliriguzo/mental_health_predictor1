@@ -1,7 +1,8 @@
 # Mental Health Disorder Risk Predictor System
 
 ## Project Overview
-The Mental Health Disorder Risk Predictor is an applied artificial intelligence web application designed to evaluate an individual's statistical risk of requiring mental health treatment based on demographic characteristics, workplace environmental factors, and organizational mental health support structures. Built as a capstone project for the Professional Diploma in Artificial Intelligence at Cosmopolitan University, Abuja, this system bridges predictive analytics and digital health accessibility.
+The Mental Health Disorder Risk Predictor is an AI-powered machine learning application developed to evaluate an individual's statistical risk of requiring mental health treatment based on demographic characteristics, workplace environmental factors, and organizational mental health support structures. This system bridges predictive analytics and digital health accessibility.
+Moreso, the system applies a trained classification model to generate predictive insights through an interactive web interface, promoting mental health awareness and informed decision-making.
 
 ## Live Application & Integration
 * **Streamlit Web Application:** [https://mentalhealthpredictor1.streamlit.app/](https://mentalhealthpredictor1.streamlit.app/)
