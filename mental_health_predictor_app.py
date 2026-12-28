@@ -92,24 +92,29 @@ st.write("🧪 Feature vector length:", len(final_input))  # Should be 23
 # Scale the input
 final_input_np = scaler.transform([final_input])
 
+
 # Prediction
-# if st.button("Predict"):
 if st.button("Submit and Get your Result"):
+
     prediction = model.predict(final_input_np)
-if prediction[0] == 1:
-    st.warning(
-        "⚠️ The model indicates an elevated likelihood "
-        "of requiring mental health treatment. "
-        "Consider consulting a qualified mental health professional or visit a government approved hospital."
+
+    if prediction[0] == 1:
+        st.warning(
+            "⚠️ The model indicates an elevated likelihood "
+            "of requiring mental health treatment. "
+            "Consider consulting a qualified mental health "
+            "professional or visiting a government-approved hospital."
+        )
+
+    else:
+        st.success(
+            "✅ The model does not indicate an elevated "
+            "likelihood of requiring mental health treatment."
+        )
+
+    st.caption(
+        "This is an artificial intelligence-based machine "
+        "learning prediction and not a medical diagnosis. "
+        "Please consult a qualified mental health professional "
+        "for proper medical assessment."
     )
-else:
-    st.success(
-        "✅ The model does not indicate an elevated "
-        "likelihood of requiring mental health treatment."
-    )
-
-st.caption(
-    "This is a Artificial Intelligence machine learning process, for medical diagnosis a qualified mental health professional or visit a government approved hospital."
-)
-
-
