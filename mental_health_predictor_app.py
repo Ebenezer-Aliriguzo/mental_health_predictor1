@@ -24,7 +24,8 @@ Enter the required details below and click **Submit and Get your Result** to see
 
 # Input form
 gender = st.selectbox("Gender", ["Male", "Female", "Other"])
-age = st.slider("Age", 18, 65, 30)
+# age = st.slider("Age", 18, 65, 30)
+age = st.slider("Age", 18, 85, 30)
 country = st.selectbox("Country", ["United States", "United Kingdom", "Canada", "Germany", "India", "Nigeria", "Others"])
 self_employed = st.selectbox("Are you self-employed?", ["Yes", "No"])
 family_history = st.selectbox("Family history of mental illness?", ["Yes", "No"])
