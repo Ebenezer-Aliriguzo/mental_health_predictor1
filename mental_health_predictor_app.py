@@ -87,14 +87,15 @@ for val, enc in zip(input_data, encoders):
 final_input = [age] + encoded
 
 # ✅ Debug: Show length of input vector
-st.write("🧪 Feature vector length:", len(final_input))  # Should be 23
+# st.write("🧪 Feature vector length:", len(final_input))  
+# Should be 23
 
 # Scale the input
 final_input_np = scaler.transform([final_input])
 
 
 # Prediction
-if st.button("Submit and Get your Result"):
+if st.button("Submit and Get Your Result"):
 
     prediction = model.predict(final_input_np)
 
